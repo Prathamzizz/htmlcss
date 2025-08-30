@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    .nav{
+        display: flex;
+        gap: 100px;
+        position: sticky;
+        border: 2px solid black;
+        height: 70px;
+        font-size: 30px;
+        font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        width: 100vw;
+        top: 0;
+        /* overflow: auto; */
+        background-color: red;
+        
+        
+    }
+    .home{
+        background-color: white;
+    }
+    h1{
+        display: flex;
+        justify-content: center;
+        
+
+    }
+    .hero{
+        background-color: red;
+        height: 65vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        color: white;
+        gap: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    .hero button {
+    height: 70px;
+    width: 200px;
+    font-size: 30px;
+    background-color: black; 
+    color: white;            
+    border: none;            
+    border-radius: 5px;      
+    cursor: pointer;         
+}
+.text1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+    padding: 20px;
+    gap: 40px;
+}
+
+.text1 .content {
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.6;
+    
+}
+.content p{
+    margin-top: 30px;
+}
+
+.text1 .image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.text1 .image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px; /* Optional: for rounded corners */
+}
+
+</style>
+<body>
+
+        <div class="nav">
+            <div class="home">Home</div>
+            <div>Link1</div>
+            <div>Link2</div>
+            <div>Link3</div>
+            <div>Link4</div>
+            
+        </div>
+    <div class="hero">
+           <h1>START Page</h1> <br>
+           <h2>Template by w3.css</h2>
+           <button>Get Started</button>
+    </div>
+   <div class="text1">
+    <div class="content">
+        <h3>Lorem Ipsum</h3>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut 
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+            nisi ut aliquip ex ea commodo consequat.
+        </p>
+    </div>
+    <div class="image">
+        <img src="https://images.theconversation.com/files/651621/original/file-20250226-32-jxjhmy.jpg?ixlib=rb-4.1.0&rect=0%2C0%2C5991%2C3997&q=20&auto=format&w=320&fit=clip&dpr=2&usm=12&cs=strip" alt="Sample Image">
+    </div>
+</div>
+
+</body>
+</html>

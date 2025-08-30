@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        p.firstPara{
+            font-size: 25px;
+            
+            padding: 100px;
+        }
+        .modal{
+            background-color: rgba(0, 0, 0, 0.471);
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal>.dialog{
+            background-color: white;
+            width: 300px;
+        }
+
+        .modal>.dialog>p{
+            font-size: 18px;
+               padding: 12px;
+            
+        }
+        .modal>.dialog>p:nth-child(1){
+            background-color: yellow;
+         
+
+
+        }
+
+        .modal>.dialog>div{
+            padding: 12px;
+        }
+        .modal>.dialog>div>button{
+            padding: 12px 24px;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+        }
+        .modal>.dialog>div>button:nth-child(1){
+            border: 1px solid red;
+        }
+
+        .modal>.dialog>div>button:nth-child(2){
+            border: 1px solid green;
+        }        
+   
+    </style>
+</head>
+<body>
+    <p class="firstPara">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Debitis saepe corporis quaerat velit maiores? Optio natus cumque eius facilis, dignissimos maiores adipisci officiis repellendus iusto! Reiciendis, nam consectetur! Eos, accusamus.
+    </p>
+
+    <div class="modal">
+        <div class="dialog">
+            <p>Warning</p>
+            <p>Are you sure? You want to delete this item?</p>
+
+            <div>
+                <button>OK</button>
+                <button>Cancel</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

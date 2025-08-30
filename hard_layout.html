@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: "Montserrat", sans-serif;
+                --navBg: #535353;
+            }
+            ul{
+                list-style: none;
+            }
+            .main_container{
+                background-color: black;
+                color: white;
+                display: flex;
+
+                height: 100vh;
+                overflow: hidden;
+            }
+            .main{
+                height: 100vh;
+                overflow: auto;
+            }
+            nav{
+                background-color: var(--navBg);
+            }
+            .main_container>.main{
+                flex-grow: 1;
+            }
+            .main_container>nav>ul{
+
+                display: flex;
+                flex-direction: column;
+           
+            }
+             .main_container>nav>ul>li{
+                padding: 16px;
+                display: flex;
+                flex-direction: column;
+                gap: 5px;
+                align-items: center;
+                font-size: 12px;
+                cursor: pointer;
+
+                text-transform: uppercase;
+                
+             }
+             nav>ul>li:nth-child(1){
+                background-color: black;
+             }
+             nav>ul>li:nth-child(1):hover{
+                background-color: #535353;
+             }
+             nav>ul>li:hover{
+                background-color: black;
+             }
+               .main_container>nav>ul>li>i{
+                font-size: 36px;
+               }
+        </style>
+</head>
+
+<body>
+    <div class="main_container">
+        <nav>
+            <img style="width: 120px;" src="https://www.w3schools.com/w3images/avatar_smoke.jpg" alt="">
+
+            <ul>
+                <li>
+                    <i class="fa-solid fa-house"></i>
+                    Home
+                </li>
+                <li><i class="fa-solid fa-user"></i>
+                    About</li>
+                <li><i class="fa-solid fa-eye"></i> Photos</li>
+                <li> <i class="fa-solid fa-envelope"></i> Contact</li>
+            </ul>
+        </nav>
+        <div class="main">
+            <img src="https://www.w3schools.com/w3images/man_smoke.jpg" alt="">
+        </div>
+    </div>
+</body>
+
+</html>

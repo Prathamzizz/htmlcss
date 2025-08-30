@@ -1,0 +1,26 @@
+.tour_dates{
+    background-color: black;
+    color: black;
+    padding: 100px 300px;
+
+    display: flex;
+
+    flex-direction: column;
+    align-items: center;
+}
+
+.tour_dates>ul{
+    background-color: rgb(212, 212, 212);
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    
+}
+
+.tour_dates>ul>li{
+    padding: 8px;
+    background-color: white;
+    color: #757575;
+}

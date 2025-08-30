@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Montserrat", sans-serif;
+        --navBg: #535353;
+    }
+
+    .main_container {
+        height: 100vh;
+        background-color: black;
+        color: white;
+        display: flex;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    .main {
+        height: 100vh;
+        overflow: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        padding: 40px 20px;
+        padding-top: 15vh;
+        flex: 1;
+        /* ADDITION 1: Make content area flexible */
+    }
+
+    nav {
+        background-color: var(--navBg);
+        flex-shrink: 0;
+        /* ADDITION 2: Prevent navbar from shrinking */
+    }
+
+    .main_container>.main {
+        flex-grow: 1;
+    }
+
+    .main_container>nav>ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .main_container>nav>ul>li {
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        align-items: center;
+        font-size: 12px;
+        cursor: pointer;
+        text-transform: uppercase;
+    }
+
+    nav>ul>li:nth-child(1) {
+        background-color: black;
+    }
+
+    nav>ul>li:nth-child(1):hover {
+        background-color: #535353;
+    }
+
+    nav>ul>li:hover {
+        background-color: black;
+    }
+
+    .main_container>nav>ul>li>i {
+        font-size: 36px;
+    }
+
+    .main>h1 {
+        font-size: 60px;
+        font-weight: normal;
+        letter-spacing: 4px;
+        margin-bottom: 15px;
+    }
+
+    .main>p {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+
+    .main>img {
+        max-width: 90%;
+        width: 800px;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .text {
+        background-color: black;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        text-align: start;
+        padding: 40px;
+    }
+
+    .text>h2 {
+        font-weight: normal;
+        font-size: 40px;
+    }
+
+    .text>hr {
+        width: 240px;
+        border: 1px solid gray;
+    }
+
+    .skills {
+        margin-bottom: 60px;
+    }
+
+    .skills h2 {
+        font-size: 36px;
+        font-weight: normal;
+        margin-bottom: 40px;
+    }
+
+    .skills div {
+        margin-bottom: 30px;
+    }
+
+    .skills p {
+        font-size: 14px;
+        letter-spacing: 3px;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        color: #ccc;
+    }
+
+    .bar {
+        width: 100%;
+        height: 20px;
+        background: white;
+        display: flex;
+    }
+
+    .fill {
+        background: #888;
+        height: 100%;
+        display: flex;
+    }
+
+
+
+    .stats {
+        background: #f5f5f5;
+        color: #333;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: space-around;
+        margin-bottom: 40px;
+    }
+
+    .stats div {
+        text-align: center;
+
+    }
+
+    .stats h3 {
+        font-size: 48px;
+        font-weight: 300;
+        margin-bottom: 10px;
+
+    }
+
+    .stats p {
+        font-size: 16px;
+        color: #666;
+    }
+
+    .btn {
+        background: #f5f5f5;
+        color: #333;
+        padding: 15px 30px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .tables>h1 {
+        font-size: 2.5rem;
+        font-weight: 300;
+        margin-bottom: 40px
+    }
+
+    .cards {
+        display: flex;
+        gap: 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .card {
+        background-color: #666;
+        flex: 1;
+        min-width: 400px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        transition: background-color 0.3s ease;
+        cursor: pointer;
+    }
+
+    .card:hover {
+        background-color: #888;
+    }
+
+    .card h2 {
+        font-size: 1.5rem;
+        font-weight: 300;
+        color: #ccc;
+        padding: 30px;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .card div {
+        padding: 15px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: #000;
+    }
+
+    .price {
+        font-size: 3rem;
+        font-weight: 300;
+        color: #000;
+    }
+
+    .period {
+        font-size: 0.9rem;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    button {
+        background-color: rgba(255, 255, 255, 0.1);
+        border: none;
+        color: #000;
+        padding: 15px 30px;
+        font-size: 1rem;
+        cursor: pointer;
+        margin: 20px;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #000;
+        color: white;
+    }
+</style>
+
+<body>
+    <div class="main_container">
+        <nav>
+            <img style="width: 120px;" src="https://www.w3schools.com/w3images/avatar_smoke.jpg" alt="">
+            <ul>
+                <li>
+                    <i class="fa-solid fa-house"></i>
+                    HOME
+                </li>
+                <li><i class="fa-solid fa-user"></i>ABOUT</li>
+                <li><i class="fa-solid fa-eye"></i>PHOTOS</li>
+                <li><i class="fa-solid fa-envelope"></i>CONTACT</li>
+            </ul>
+        </nav>
+        <div class="main">
+            <h1>I'm John Doe.</h1>
+            <p>Photographer and Web Designer.</p>
+            <img src="https://www.w3schools.com/w3images/man_smoke.jpg" alt="">
+            <div class="text">
+                <h2>My Name</h2>
+                <hr>
+                <p>
+                    Some text about me. Some text about me. I am lorem ipsum consectetur adipiscing elit, sed do eiusmod
+                    tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+                    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                    reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint
+                    occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
+                    consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+                    enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo
+                    consequat.</p>
+                <div class="skills">
+                    <h2>My Skills</h2>
+
+                    <div>
+                        <p>Photography</p>
+                        <div class="bar">
+                            <div class="fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p>Web Design</p>
+                        <div class="bar">
+                            <div class="fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p>Photoshop</p>
+                        <div class="bar">
+                            <div class="fill" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div>
+                        <h3>11+</h3>
+                        <p>Partners</p>
+                    </div>
+                    <div>
+                        <h3>55+</h3>
+                        <p>Projects Done</p>
+                    </div>
+                    <div>
+                        <h3>89+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div>
+                        <h3>150+</h3>
+                        <p>Meetings</p>
+                    </div>
+                </div>
+
+                <a style="width: fit-content;" href="#" class="btn">
+                    <i class="fa-solid fa-download"></i>
+                    Download Resume
+                </a>
+            </div>
+            <div class="tables">
+                <h1>My Price</h1>
+
+                <div class="cards">
+                    <div class="card">
+                        <h2>Basic</h2>
+                        <div>Web Design</div>
+                        <div>Photography</div>
+                        <div>5GB Storage</div>
+                        <div>Mail Support</div>
+                        <div class="price">$ 10</div>
+                        <div class="period">per month</div>
+                        <button>Sign Up</button>
+                    </div>
+
+                    <div class="card">
+                        <h2>Pro</h2>
+                        <div>Web Design</div>
+                        <div>Photography</div>
+                        <div>50GB Storage</div>
+                        <div>Endless Support</div>
+                        <div class="price">$ 25</div>
+                        <div class="period">per month</div>
+                        <button>Sign Up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>

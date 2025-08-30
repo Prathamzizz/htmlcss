@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+         font-family: "Montserrat", sans-serif;
+        --red: #f44336;
+      }
+ 
+      nav {
+        background-color: var(--red);
+        display: flex;
+        box-shadow:0 2px 5px 0 rgba(0, 0, 0, 0.16);
+        position: sticky;
+      }
+      nav > button {
+        padding: 12px 24px;
+        background-color: transparent;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+      }
+      nav > button:hover {
+        background-color: white;
+        color: black;
+      }
+      nav > button:nth-child(1) {
+        background-color: white;
+        color: black;
+      }
+      nav > button:nth-child(1):hover {
+        background-color: rgb(230, 230, 230);
+      }
+
+      .heroSection{
+        
+        background-color: var(--red);
+        color: white;
+        display: flex;
+        gap: 20px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        height: 500px;
+    }
+
+    .heroSection>h2{
+        font-size: 64px;
+        font-weight: normal;
+
+    }
+    .heroSection>p{
+        font-size: 24px;
+    }
+    .heroSection>button{
+        padding: 12px 24px;
+        font-size: 18px;
+        background-color: black;
+        color: white;
+        border: none;
+        cursor: pointer;
+
+    }
+    .heroSection>button:hover{
+        background-color: rgb(194, 194, 194);
+        color: black;
+    }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <button>Home</button>
+      <button>Link 1</button>
+      <button>Link 2</button>
+      <button>Link 3</button>
+      <button>Link 4</button>
+    </nav>
+
+
+    <div class="heroSection">
+        <h2>START PAGE</h2>
+        <p>Template by w3.css</p>
+        <button>Get Started</button>
+    </div>
+
+  </body>
+</html>

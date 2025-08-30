@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .container{
+            background-color: black;
+            display: grid;
+            gap: 10px;
+            grid-template-columns: 150px auto 100px;
+            grid-template-rows: 100px auto 100px;
+            height: 100vh;
+        }
+        .header, .nav, .article, .ads, .footer{
+            background-color: yellow;
+            
+        }
+
+        .header{
+            grid-column: 1/4;
+        }
+
+        .nav{
+            grid-row: 2/4;
+        }
+        .footer{
+            grid-column: 2/4;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            Header
+        </div>
+        <div class="nav">
+            Nav
+        </div>
+
+        <div class="article">
+            Article
+        </div>
+
+        <div class="ads">Ads</div>
+
+        <div class="footer">Footer</div>
+    </div>
+</body>
+
+</html>
